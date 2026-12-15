@@ -8,9 +8,7 @@ const Header: FC = () => {
     <header css={styles.header}>
       <div css={styles.inner}>
         <h1 css={styles.title}>
-          <Link href="/">
-            <a>Lodash Examples</a>
-          </Link>
+          <Link href="/">Lodash Examples</Link>
         </h1>
       </div>
     </header>

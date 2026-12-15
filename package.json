@@ -5,47 +5,53 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "export": "next build && next export -o dist",
+    "export": "STATIC_EXPORT=1 next build",
     "start": "next start",
     "lint": "next lint"
   },
   "dependencies": {
-    "@emotion/babel-plugin": "^11.10.2",
-    "@emotion/react": "^11.10.4",
-    "framer-motion": "^7.6.1",
-    "lodash": "^4.17.21",
-    "moment": "^2.29.4",
-    "next": "12.3.1",
-    "react": "18.2.0",
-    "react-dom": "18.2.0",
+    "@emotion/babel-plugin": "^11.13.5",
+    "@emotion/react": "^11.14.0",
+    "framer-motion": "^12.43.0",
+    "lodash": "^4.18.1",
+    "moment": "^2.31.0",
+    "next": "15.5.29",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
     "sanitize.css": "^13.0.0"
   },
   "devDependencies": {
-    "@types/lodash": "^4.14.186",
+    "@types/lodash": "^4.17.28",
     "@types/node": "18.11.5",
-    "@types/react": "18.0.22",
-    "@types/react-dom": "18.0.7",
-    "@types/react-syntax-highlighter": "^15.5.5",
-    "@typescript-eslint/eslint-plugin": "^5.0.0",
-    "@typescript-eslint/parser": "^5.41.0",
-    "eslint": "^8.0.1",
-    "eslint-config-next": "12.3.1",
-    "eslint-config-prettier": "^8.5.0",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@types/react-syntax-highlighter": "^15.5.13",
+    "@typescript-eslint/eslint-plugin": "^5.62.0",
+    "@typescript-eslint/parser": "^5.62.0",
+    "eslint": "^8.57.1",
+    "eslint-config-next": "15.5.29",
+    "eslint-config-prettier": "^8.10.2",
     "eslint-config-standard-with-typescript": "^23.0.0",
-    "eslint-plugin-import": "^2.25.2",
-    "eslint-plugin-n": "^15.0.0",
-    "eslint-plugin-promise": "^6.0.0",
-    "eslint-plugin-react": "^7.31.10",
-    "eslint-plugin-react-hooks": "^4.6.0",
+    "eslint-plugin-import": "^2.32.0",
+    "eslint-plugin-n": "^15.7.0",
+    "eslint-plugin-promise": "^6.6.0",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^5.2.0",
     "eslint-plugin-unused-imports": "^2.0.0",
-    "postcss": "^8.4.18",
+    "postcss": "^8.5.35",
     "postcss-syntax": "^0.36.2",
-    "prettier": "^2.7.1",
-    "react-syntax-highlighter": "^15.5.0",
-    "sass": "^1.55.0",
-    "typescript": "^4.8.4"
+    "prettier": "^2.8.8",
+    "react-syntax-highlighter": "^16.1.2",
+    "sass": "^1.109.0",
+    "typescript": "^4.9.5"
   },
   "volta": {
     "node": "22.14.0"
+  },
+  "pnpm": {
+    "overrides": {
+      "postcss@8.4.31": "^8.5.23",
+      "rimraf@<4": "^6.1.5"
+    }
   }
 }
