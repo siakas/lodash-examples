@@ -6,9 +6,7 @@ import * as styles from './BackHomeButton.styles'
 const BackHomeButton: FC = () => {
   return (
     <div css={styles.button}>
-      <Link href="/">
-        <a>トップへ戻る</a>
-      </Link>
+      <Link href="/">トップへ戻る</Link>
     </div>
   )
 }

@@ -1,4 +1,5 @@
 import type { AppProps } from 'next/app'
+import type { JSX } from 'react'
 
 import { AnimatePresence } from 'framer-motion'
 
@@ -7,10 +8,7 @@ import 'sanitize.css'
 
 function MyApp({ Component, pageProps, router }: AppProps): JSX.Element {
   return (
-    <AnimatePresence
-      exitBeforeEnter
-      onExitComplete={() => window.scrollTo(0, 0)}
-    >
+    <AnimatePresence mode="wait" onExitComplete={() => window.scrollTo(0, 0)}>
       <Component key={router.asPath} {...pageProps} />
     </AnimatePresence>
   )

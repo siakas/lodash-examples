@@ -44,87 +44,77 @@ const Home: NextPage = () => {
       <h3>紅葉スポット</h3>
       <ul css={styles.index}>
         <li>
-          <Link href="/spots/">
-            <a>紅葉スポット全表示</a>
-          </Link>
+          <Link href="/spots/">紅葉スポット全表示</Link>
         </li>
         <li>
           <Link href="/spots/filter/">
-            <a>条件に一致するもので絞り込む（filter）</a>
+            条件に一致するもので絞り込む（filter）
           </Link>
         </li>
         <li>
           <Link href="/spots/filter-includes/">
-            <a>配列の条件に一致するもので絞り込む（filter, includes）</a>
+            配列の条件に一致するもので絞り込む（filter, includes）
           </Link>
         </li>
         <li>
           <Link href="/spots/find/">
-            <a>条件に一致する最初の要素を取得する（find）</a>
+            条件に一致する最初の要素を取得する（find）
           </Link>
         </li>
         <li>
           <Link href="/spots/padstart/">
-            <a>ゼロパディング、ゼロサプレス（padStart, trimStart）</a>
+            ゼロパディング、ゼロサプレス（padStart, trimStart）
           </Link>
         </li>
       </ul>
       <h3>ニュース一覧</h3>
       <ul css={styles.index}>
         <li>
-          <Link href="/news/">
-            <a>ニュース一覧全表示</a>
-          </Link>
+          <Link href="/news/">ニュース一覧全表示</Link>
         </li>
         <li>
           <Link href="/news/take/">
-            <a>配列の最初から指定した件数の値を取得（take）</a>
+            配列の最初から指定した件数の値を取得（take）
           </Link>
         </li>
         <li>
-          <Link href="/news/chunk/">
-            <a>指定した件数で配列を分割する（chunk）</a>
-          </Link>
+          <Link href="/news/chunk/">指定した件数で配列を分割する（chunk）</Link>
         </li>
         <li>
           <Link href="/news/orderby/">
-            <a>指定したプロパティの値（あるいは関数）でソートする（orderBy）</a>
+            指定したプロパティの値（あるいは関数）でソートする（orderBy）
           </Link>
         </li>
         <li>
           <Link href="/news/clonedeep/">
-            <a>配列やオブジェクトを深い階層までまるごと複製する（cloneDeep）</a>
+            配列やオブジェクトを深い階層までまるごと複製する（cloneDeep）
           </Link>
         </li>
         <li>
           <Link href="/news/map/">
-            <a>配列をループして整形し、あらたな配列を生成（map）</a>
+            配列をループして整形し、あらたな配列を生成（map）
           </Link>
         </li>
         <li>
           <Link href="/news/map-uniqueby/">
-            <a>map で生成した配列から重複した内容を削除（map, uniqBy）</a>
+            map で生成した配列から重複した内容を削除（map, uniqBy）
           </Link>
         </li>
       </ul>
       <h3>採用情報</h3>
       <ul css={styles.index}>
         <li>
-          <Link href="/recruit/">
-            <a>採用情報全表示</a>
-          </Link>
+          <Link href="/recruit/">採用情報全表示</Link>
         </li>
         <li>
           <Link href="/recruit/groupby/">
-            <a>指定したプロパティによるグループ化（groupBy）</a>
+            指定したプロパティによるグループ化（groupBy）
           </Link>
         </li>
         <li>
           <Link href="/recruit/mapvalues-groupby/">
-            <a>
-              グループ化されたオブジェクトの配列をさらにグループ化（groupBy,
-              mapValues）
-            </a>
+            グループ化されたオブジェクトの配列をさらにグループ化（groupBy,
+            mapValues）
           </Link>
         </li>
         {/* <li>
@@ -136,23 +126,17 @@ const Home: NextPage = () => {
       <h3>二十四節気</h3>
       <ul css={styles.index}>
         <li>
-          <Link href="/calendar/">
-            <a>二十四節気全表示</a>
-          </Link>
+          <Link href="/calendar/">二十四節気全表示</Link>
         </li>
         <li>
           <Link href="/calendar/map/">
-            <a>
-              Lodash
-              のメソッドチェーンを使った、プロパティの追加やソート等による配列の整形（Wrapper
-              記法, map, sortBy）
-            </a>
+            Lodash
+            のメソッドチェーンを使った、プロパティの追加やソート等による配列の整形（Wrapper
+            記法, map, sortBy）
           </Link>
         </li>
         <li>
-          <Link href="/calendar/keyby/">
-            <a>配列のオブジェクト化（keyBy）</a>
-          </Link>
+          <Link href="/calendar/keyby/">配列のオブジェクト化（keyBy）</Link>
         </li>
       </ul>
     </DefaultLayout>
